@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi 👋, I'm Logapriya S
 
-<!--
-**LogapriyaSubramani/LogapriyaSubramani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍💻 About Me
+- 🎓 B.Tech Information Technology Student
+- 💻 Aspiring Software Engineer
+- 📱 Flutter & Python Developer
+- 🤖 AI Enthusiast
+- 🌱 Currently building real-world projects
 
-Here are some ideas to get you started:
+## 🚀 Projects
+- 🗺️ Paavai Indoor Navigation System (Flutter)
+- 🏦 AI Voice Banking System (Python, Flask)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Python
+- Flutter
+- Dart
+- HTML
+- CSS
+- JavaScript
+- Flask
+- SQLite
+- Git
+- GitHub
+
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/logapriyas524/
+- GitHub: https://github.com/LogapriyaSubramani
+
+⭐ Thanks for visiting my profile!
